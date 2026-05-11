@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EFEE4118-0DAE-4482-A209-29F7FDB93679}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Part2_Ado.noet</RootNamespace>
+    <AssemblyName>Part2 Ado.noet</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Component\COMPONENTForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\COMPONENTForm.Designer.cs">
+      <DependentUpon>COMPONENTForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Component\ComponentInsert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\ComponentInsert.Designer.cs">
+      <DependentUpon>ComponentInsert.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Component\ComponentUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\ComponentUpdate.Designer.cs">
+      <DependentUpon>ComponentUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IC\ICUPDATE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IC\ICUPDATE.Designer.cs">
+      <DependentUpon>ICUPDATE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manufacturer\ManufacturerInsert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manufacturer\ManufacturerInsert.Designer.cs">
+      <DependentUpon>ManufacturerInsert.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manufacturer\MANUFACTURERUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manufacturer\MANUFACTURERUpdate.Designer.cs">
+      <DependentUpon>MANUFACTURERUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Processor\ProcessorInsert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Processor\ProcessorInsert.Designer.cs">
+      <DependentUpon>ProcessorInsert.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IC\ICINSERT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IC\ICINSERT.Designer.cs">
+      <DependentUpon>ICINSERT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IC\ICForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IC\ICForm.Designer.cs">
+      <DependentUpon>ICForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manufacturer\MANUFACTURERForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manufacturer\MANUFACTURERForm.Designer.cs">
+      <DependentUpon>MANUFACTURERForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Processor\ProcessorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Processor\ProcessorForm.Designer.cs">
+      <DependentUpon>ProcessorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Processor\ProcessorUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Processor\ProcessorUpdate.Designer.cs">
+      <DependentUpon>ProcessorUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Component\COMPONENTForm.resx">
+      <DependentUpon>COMPONENTForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\ComponentInsert.resx">
+      <DependentUpon>ComponentInsert.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IC\ICForm.resx">
+      <DependentUpon>ICForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IC\ICINSERT.resx">
+      <DependentUpon>ICINSERT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Manufacturer\MANUFACTURERForm.resx">
+      <DependentUpon>MANUFACTURERForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Manufacturer\ManufacturerInsert.resx">
+      <DependentUpon>ManufacturerInsert.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Processor\ProcessorForm.resx">
+      <DependentUpon>ProcessorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Processor\ProcessorInsert.resx">
+      <DependentUpon>ProcessorInsert.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Img\asu.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Img\Screenshot 2026-05-07 203918.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

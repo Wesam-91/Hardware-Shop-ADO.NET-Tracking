@@ -1,0 +1,252 @@
+﻿namespace Part2_Ado.noet
+{
+    partial class ComponentUpdate
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.Component_ID = new System.Windows.Forms.TextBox();
+            this.ComponentName = new System.Windows.Forms.TextBox();
+            this.Type = new System.Windows.Forms.TextBox();
+            this.Impedance = new System.Windows.Forms.TextBox();
+            this.Material = new System.Windows.Forms.TextBox();
+            this.Price = new System.Windows.Forms.TextBox();
+            this.Min_Voltage = new System.Windows.Forms.TextBox();
+            this.Max_Voltage = new System.Windows.Forms.TextBox();
+            this.Max_Clock = new System.Windows.Forms.TextBox();
+            this.Quantity = new System.Windows.Forms.TextBox();
+            this.Max_Temp = new System.Windows.Forms.TextBox();
+            this.Package_Id_combo = new System.Windows.Forms.ComboBox();
+            this.Submit = new System.Windows.Forms.Button();
+
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+
+            this.SuspendLayout();
+
+            this.Component_ID.Location = new System.Drawing.Point(12, 21);
+            this.Component_ID.Name = "Component_ID";
+            this.Component_ID.Size = new System.Drawing.Size(159, 20);
+            this.Component_ID.TabIndex = 0;
+            this.Component_ID.ReadOnly = true;
+
+            this.ComponentName.Location = new System.Drawing.Point(12, 61);
+            this.ComponentName.Name = "ComponentName";
+            this.ComponentName.Size = new System.Drawing.Size(159, 20);
+            this.ComponentName.TabIndex = 1;
+
+            this.Type.Location = new System.Drawing.Point(12, 103);
+            this.Type.Name = "Type";
+            this.Type.Size = new System.Drawing.Size(159, 20);
+            this.Type.TabIndex = 2;
+
+            this.Impedance.Location = new System.Drawing.Point(12, 148);
+            this.Impedance.Name = "Impedance";
+            this.Impedance.Size = new System.Drawing.Size(159, 20);
+            this.Impedance.TabIndex = 3;
+
+            this.Material.Location = new System.Drawing.Point(189, 21);
+            this.Material.Name = "Material";
+            this.Material.Size = new System.Drawing.Size(159, 20);
+            this.Material.TabIndex = 4;
+
+            this.Price.Location = new System.Drawing.Point(189, 64);
+            this.Price.Name = "Price";
+            this.Price.Size = new System.Drawing.Size(159, 20);
+            this.Price.TabIndex = 5;
+
+            this.Min_Voltage.Location = new System.Drawing.Point(189, 103);
+            this.Min_Voltage.Name = "Min_Voltage";
+            this.Min_Voltage.Size = new System.Drawing.Size(159, 20);
+            this.Min_Voltage.TabIndex = 6;
+
+            this.Max_Voltage.Location = new System.Drawing.Point(189, 148);
+            this.Max_Voltage.Name = "Max_Voltage";
+            this.Max_Voltage.Size = new System.Drawing.Size(159, 20);
+            this.Max_Voltage.TabIndex = 7;
+
+            this.Max_Clock.Location = new System.Drawing.Point(369, 21);
+            this.Max_Clock.Name = "Max_Clock";
+            this.Max_Clock.Size = new System.Drawing.Size(159, 20);
+            this.Max_Clock.TabIndex = 8;
+
+            this.Quantity.Location = new System.Drawing.Point(369, 64);
+            this.Quantity.Name = "Quantity";
+            this.Quantity.Size = new System.Drawing.Size(159, 20);
+            this.Quantity.TabIndex = 9;
+
+            this.Max_Temp.Location = new System.Drawing.Point(369, 103);
+            this.Max_Temp.Name = "Max_Temp";
+            this.Max_Temp.Size = new System.Drawing.Size(159, 20);
+            this.Max_Temp.TabIndex = 10;
+
+            this.Package_Id_combo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.Package_Id_combo.Location = new System.Drawing.Point(369, 147);
+            this.Package_Id_combo.Name = "Package_Id_combo";
+            this.Package_Id_combo.Size = new System.Drawing.Size(159, 21);
+            this.Package_Id_combo.TabIndex = 11;
+
+            this.Submit.BackColor = System.Drawing.Color.Green;
+            this.Submit.ForeColor = System.Drawing.Color.White;
+            this.Submit.Location = new System.Drawing.Point(502, 197);
+            this.Submit.Name = "Submit";
+            this.Submit.Size = new System.Drawing.Size(112, 34);
+            this.Submit.TabIndex = 12;
+            this.Submit.Text = "Update";
+            this.Submit.UseVisualStyleBackColor = false;
+            this.Submit.Click += new System.EventHandler(this.Submit_Click);
+
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(12, 5);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(76, 13);
+            this.label1.Text = "Component ID";
+
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(12, 45);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(35, 13);
+            this.label2.Text = "Name";
+
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(12, 87);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(31, 13);
+            this.label3.Text = "Type";
+
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(12, 132);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(60, 13);
+            this.label4.Text = "Impedance";
+
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(186, 9);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(44, 13);
+            this.label5.Text = "Material";
+
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(186, 48);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(31, 13);
+            this.label6.Text = "Price";
+
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(186, 87);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(63, 13);
+            this.label7.Text = "Min Voltage";
+
+            this.label8.AutoSize = true;
+            this.label8.Location = new System.Drawing.Point(186, 132);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(66, 13);
+            this.label8.Text = "Max Voltage";
+
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(366, 5);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(57, 13);
+            this.label9.Text = "Max Clock";
+
+            this.label10.AutoSize = true;
+            this.label10.Location = new System.Drawing.Point(366, 48);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(46, 13);
+            this.label10.Text = "Quantity";
+
+            this.label11.AutoSize = true;
+            this.label11.Location = new System.Drawing.Point(366, 87);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(58, 13);
+            this.label11.Text = "Max Temp";
+
+            this.label12.AutoSize = true;
+            this.label12.Location = new System.Drawing.Point(366, 132);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(50, 13);
+            this.label12.Text = "Package";
+
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(626, 252);
+            this.Controls.Add(this.Submit);
+            this.Controls.Add(this.Package_Id_combo);
+            this.Controls.Add(this.Max_Temp);
+            this.Controls.Add(this.Quantity);
+            this.Controls.Add(this.Max_Clock);
+            this.Controls.Add(this.Max_Voltage);
+            this.Controls.Add(this.Min_Voltage);
+            this.Controls.Add(this.Price);
+            this.Controls.Add(this.Material);
+            this.Controls.Add(this.Impedance);
+            this.Controls.Add(this.Type);
+            this.Controls.Add(this.ComponentName);
+            this.Controls.Add(this.Component_ID);
+            this.Controls.Add(this.label12);
+            this.Controls.Add(this.label11);
+            this.Controls.Add(this.label10);
+            this.Controls.Add(this.label9);
+            this.Controls.Add(this.label8);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.label5);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Name = "ComponentUpdate";
+            this.Text = "Update Component";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        private System.Windows.Forms.TextBox Component_ID;
+        private System.Windows.Forms.TextBox ComponentName;
+        private System.Windows.Forms.TextBox Type;
+        private System.Windows.Forms.TextBox Impedance;
+        private System.Windows.Forms.TextBox Material;
+        private System.Windows.Forms.TextBox Price;
+        private System.Windows.Forms.TextBox Min_Voltage;
+        private System.Windows.Forms.TextBox Max_Voltage;
+        private System.Windows.Forms.TextBox Max_Clock;
+        private System.Windows.Forms.TextBox Quantity;
+        private System.Windows.Forms.TextBox Max_Temp;
+        private System.Windows.Forms.ComboBox Package_Id_combo;
+        private System.Windows.Forms.Button Submit;
+
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.Label label12;
+    }
+}
